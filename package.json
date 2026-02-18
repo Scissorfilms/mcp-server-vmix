@@ -1,0 +1,30 @@
+{
+  "name": "mcp-server-vmix",
+  "version": "0.1.0",
+  "description": "MCP server for controlling vMix live video production software",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mcp-server-vmix": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "fast-xml-parser": "^5.2.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
